@@ -1,0 +1,8 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.vscode/
+catboost_info/
+dist/
+.env
